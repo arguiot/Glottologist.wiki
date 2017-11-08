@@ -14,8 +14,8 @@ You'll be able to add models with `${}`. The object that will have all the data 
 
 ```js
 glot.assign("Hello ...", {
-   en: "Hello ${data.name},
-   fr: "Bonjour ${data.name},
+   en: "Hello ${data.name}",
+   fr: "Bonjour ${data.name}",
    ...
 })
 
