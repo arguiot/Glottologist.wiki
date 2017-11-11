@@ -1,3 +1,4 @@
+## ⚠️ Here, we are working in the same project
 # `assign`
 This function will assign the translation in any languages to a model. Here is an example:
 
@@ -47,6 +48,37 @@ glot.get("Hello ...", { name: "Arthur" })
 glot.get("Hello ...", { name: "Arthur" }, "fr")
 => "Bonjour Arthur"
 ```
+# `render`
+This function will be very useful, if you want to automatically push all your translated models to your html page. Here is how you should integrate it in your **html** page:
+```html
+<div class="demo" glot-model="Hello">Hello</div>
+```
+```js
+glot.render() // will render with user's language
+glot.render("fr") // will render html in french
+```
 
+# `t`
+This function will translate a string in the language you want, using the **unofficial and free** Google Translate API.
 
-### More functions will be added to the docs soon...
+```js
+glot.t("Hello, how are you?", "fr").then(result => {
+    console.log(result)
+})
+=> "Salut comment allez-vous?"
+```
+# `autoGen`
+This function will be similar to the `t` function, but will be able to translate the same phrase automatically in different languages.
+⚠️ This function will not return any promises, so it will only be useful during the development. We don't recommend to use in development.
+```js
+glot.autoGen("Hello", ["en","fr","de","sp","zh"]) // will translate hello in english, french, german, spanish and chinese.
+```
+
+# `import`
+If you don't wan't to have `glot.assign` everywhere in your js file, you can export the data of `glot.data`, and put it in a `.json` file on your server, and import it using this function.
+
+```js
+glot.import("data.json").then(() => {
+	glot.render()
+})
+```
