@@ -1,0 +1,3 @@
+- [Home](https://github.com/arguiot/Glottologist/wiki/)
+- [Installation](https://github.com/arguiot/Glottologist/wiki/Installation-and-setup)
+- [API](https://github.com/arguiot/Glottologist/wiki/Glottologist's-API)
