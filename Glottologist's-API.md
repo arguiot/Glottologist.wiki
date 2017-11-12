@@ -1,4 +1,4 @@
-## ⚠️ Here, we are working in the same project
+## ⚠️ Here, we are working on the same project
 # `assign`
 This function will assign the translation in any languages to a model. Here is an example:
 
@@ -25,7 +25,7 @@ glot.get("Hello ...", { name: "Arthur" }, "en") // we'l come back to this functi
 ```
 
 # `get()`
-As you may think 🤔, this function will get the value from the assigned one.
+As you may think 🤔, this function will get the value of the assigned one.
 
 ```js
 glot.get("Hello")
@@ -33,7 +33,7 @@ glot.get("Hello")
 ```
 
 ## Custom lang
-By default, Glottologist will always take the browser lang. If it's not supported, it will choose english. But, if you add the 2 letters lang code at the end of the `get` function, it will force Glottologist to choose this one.
+By default, Glottologist will always take the browser lang. If it's not supported, it will choose the first item in the list. But, if you add the 2 letters lang code at the end of the `get` function, it will force Glottologist to choose this one.
 
 ```js
 glot.get("Hello", "fr")
@@ -68,14 +68,14 @@ glot.t("Hello, how are you?", "fr").then(result => {
 => "Salut comment allez-vous?"
 ```
 # `autoGen`
-This function will be similar to the `t` function, but will be able to translate the same phrase automatically in different languages.
+This function will be similar to the `t` function but will be able to translate the same phrase automatically in different languages.
 ⚠️ This function will not return any promises, so it will only be useful during the development. We don't recommend to use in development.
 ```js
-glot.autoGen("Hello", ["en","fr","de","sp","zh"]) // will translate hello in english, french, german, spanish and chinese.
+glot.autoGen("Hello", ["en","fr","de","sp","zh"]) // will translate hello in English, French, German, Spanish and Chinese.
 ```
 
 # `import`
-If you don't wan't to have `glot.assign` everywhere in your js file, you can export the data of `glot.data`, and put it in a `.json` file on your server, and import it using this function.
+If you don't want to have `glot.assign` everywhere in your js file, you can export the data of `glot.data`, and put it in a `.json` file on your server, and import it using this function.
 
 ```js
 glot.import("data.json").then(() => {
