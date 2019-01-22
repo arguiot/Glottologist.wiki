@@ -69,7 +69,7 @@ glot.t("Hello, how are you?", "fr").then(result => {
 ```
 # `autoGen`
 This function will be similar to the `t` function but will be able to translate the same phrase automatically in different languages.
-⚠️ This function will not return any promises, so it will only be useful during the development. We don't recommend to use in development.
+⚠️ This function will not return any promises, so it will only be useful during the development. We don't recommend to use it in production.
 ```js
 glot.autoGen("Hello", ["en","fr","de","sp","zh"]) // will translate hello in English, French, German, Spanish and Chinese.
 ```
